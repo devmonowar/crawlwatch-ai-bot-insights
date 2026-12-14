@@ -2,9 +2,9 @@
 Contributors: kstmonowar
 Tags: ai bots, llms txt, gptbot, ai crawler, bot traffic
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -80,6 +80,9 @@ None. CrawlWatch talks to no third-party service — the only HTTP requests it m
 
 == Changelog ==
 
+= 1.1.4 =
+* Tested with WordPress 7.2. No functional changes.
+
 = 1.1.3 =
 * Added: detects Claude-SearchBot, OAI-AdsBot, Meta-WebIndexer, Meta-ExternalFetcher, Meta-ExternalAds, Amzn-SearchBot, Amzn-User, MistralAI-Index, MistralAI-Training, Google-CloudVertexBot and Google-Agent.
 * Tested with WordPress 7.1.4. Hardened an admin notice parameter.
@@ -106,6 +109,9 @@ None. CrawlWatch talks to no third-party service — the only HTTP requests it m
 CrawlWatch logs AI crawler visits locally: time, bot name, visited URL, referrer domain, truncated user-agent, and SHA-256 hashed IP (IPv4 last octet and IPv6 /64 anonymized before hashing). Raw IPs are never stored. Retention is configurable (default 30 days) and all data is deleted on uninstall if enabled in Settings. No visitor data leaves your site.
 
 == Upgrade Notice ==
+
+= 1.1.4 =
+Compatibility release for WordPress 7.2. No settings change needed.
 
 = 1.1.2 =
 Privacy + reliability + performance fixes. No settings change needed; rescan schema once to fill the batched report.
