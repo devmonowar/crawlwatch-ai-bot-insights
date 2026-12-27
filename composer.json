@@ -16,13 +16,13 @@
 		"bot traffic",
 		"seo"
 	],
-	"homepage": "https://devmonowar.github.io/crawlwatch-ai-bot-insights/",
+	"homepage": "https://devmonowar.com/crawlwatch-ai-bot-insights/",
 	"license": "GPL-2.0-or-later",
 	"authors": [
 		{
 			"name": "Monowar Hossain",
 			"email": "devmonowar@gmail.com",
-			"homepage": "https://devmonowar.github.io/",
+			"homepage": "https://devmonowar.com/",
 			"role": "Developer"
 		}
 	],
@@ -30,7 +30,7 @@
 		"issues": "https://github.com/devmonowar/crawlwatch-ai-bot-insights/issues",
 		"source": "https://github.com/devmonowar/crawlwatch-ai-bot-insights",
 		"forum": "https://wordpress.org/support/plugin/crawlwatch-ai-bot-insights/",
-		"docs": "https://devmonowar.github.io/crawlwatch-ai-bot-insights/"
+		"docs": "https://devmonowar.com/crawlwatch-ai-bot-insights/"
 	},
 	"require": {
 		"php": ">=7.4",
